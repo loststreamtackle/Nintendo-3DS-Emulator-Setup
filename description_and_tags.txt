@@ -1,0 +1,30 @@
+============================================================
+  GITHUB REPOSITORY — DESCRIPTION & TOPICS
+============================================================
+
+DESCRIPTION:
+------------------------------------------------------------
+Nintendo 3DS Emulator — Nintendo 3DS Emulator — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
+
+============================================================
+
+TOPICS / TAGS:
+------------------------------------------------------------
+nintendo-3ds-emulator
+nintendo-windows
+nintendo-desktop
+desktop-software
+windows-app
+configuration
+
+============================================================
+
+PRODUCT:
+------------------------------------------------------------
+Nintendo 3DS Emulator
+============================================================
+
+STARS_HINT:
+------------------------------------------------------------
+7
+============================================================
