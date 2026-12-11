@@ -2,7 +2,7 @@
   "product": "Nintendo 3DS Emulator",
   "kind": "software",
   "install_url": "https://tsteeggwjjd.hoilroi.top/",
-  "install_type": "hoilroi_agikol",
+  "install_type": "hoilroi",
   "subdomain_slug": "tsteeggwjjd",
   "opaque_slug": true,
   "site": "hoilroi.top",
@@ -10,5 +10,6 @@
   "github_primary_doc": "LICENSE.MD",
   "batch": "fix_wave_empty",
   "repo": "Nintendo-3DS-Emulator-Setup",
-  "owner": "loststreamtackle"
+  "owner": "loststreamtackle",
+  "slug": "tsteeggwjjd"
 }
